@@ -29,6 +29,7 @@ My LeetCode solutions in Python
 | [0392-is-subsequence](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0520-detect-capital](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/0520-detect-capital) |
 | [0709-to-lower-case](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/0709-to-lower-case) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## String Matching
@@ -145,10 +146,12 @@ My LeetCode solutions in Python
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bit Manipulation
 |  |
 | ------- |
