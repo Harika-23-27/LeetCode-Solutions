@@ -1,14 +1,12 @@
-class Solution(object):
-    def subtractProductAndSum(self, n):
-        """
-        :type n: int
-        :rtype: int
-        """
-        p=1
-        s=0
-        for i in str(n):
-            p*=int(i)
-            s+=int(i)
-        Result=p-s
-        return Result
+class Solution:
+    def subtractProductAndSum(self, n: int) -> int:
+        a=str(n)
+        product=1
+        sum=0
+        for i in a:
+            product=product*int(i)
+            sum=sum+int(i)
+        result=product-sum
+        return result
+        
         
