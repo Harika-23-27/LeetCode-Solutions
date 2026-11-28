@@ -32,6 +32,7 @@ My LeetCode solutions in Python
 | [0520-detect-capital](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/0520-detect-capital) |
 | [0709-to-lower-case](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/0709-to-lower-case) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/Harika-23-27/LeetCode-Solutions/tree/master/3442-maximum-difference-between-even-and-odd-frequency-i) |
 ## String Matching
